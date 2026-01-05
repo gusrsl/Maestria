@@ -1,0 +1,32 @@
+# .gitignore para el laboratorio de Vagrant
+
+# Vagrant
+.vagrant/
+*.log
+
+# VirtualBox
+*.vbox
+*.vbox-prev
+*.vdi
+
+# Capturas de tráfico
+*.pcap
+*.pcapng
+
+# Capturas de pantalla temporales
+screenshots/
+capturas/
+
+# Archivos temporales de macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de respaldo
+*~
+*.bak
+*.swp
+*.swo
+
+# Archivos de sistema
+Thumbs.db

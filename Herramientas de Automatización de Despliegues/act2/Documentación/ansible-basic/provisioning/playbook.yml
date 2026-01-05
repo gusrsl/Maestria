@@ -1,0 +1,11 @@
+---
+- hosts: thisnode
+  become: true
+
+  tasks:
+    - name: Show text
+      command: cat /vagrant/Notas.txt
+      register: command_output
+    - name: Fin del playbook
+      debug: msg="CONTENT = {{command_output.stdout}}"
+

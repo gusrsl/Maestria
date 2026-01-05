@@ -1,0 +1,12 @@
+# Gemfile for WordPress Chef Cookbook
+# Used for running ChefSpec tests locally
+
+source 'https://rubygems.org'
+
+gem 'chef', '~> 17.0'
+gem 'chefspec', '~> 9.3'
+gem 'berkshelf', '~> 8.0'
+gem 'test-kitchen', '~> 3.0'
+gem 'kitchen-vagrant', '~> 1.10'
+gem 'kitchen-inspec', '~> 2.5'
+gem 'inspec', '~> 5.0'

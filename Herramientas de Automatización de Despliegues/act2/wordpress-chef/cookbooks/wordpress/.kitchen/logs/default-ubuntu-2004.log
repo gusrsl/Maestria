@@ -1,0 +1,352 @@
+I, [2026-01-04T11:31:02.599716 #6996]  INFO -- default-ubuntu-2004: -----> Converging <default-ubuntu-2004>...
+I, [2026-01-04T11:31:02.633053 #6996]  INFO -- default-ubuntu-2004: Preparing files for transfer
+I, [2026-01-04T11:31:02.633111 #6996]  INFO -- default-ubuntu-2004: Preparing dna.json
+I, [2026-01-04T11:31:02.633334 #6996]  INFO -- default-ubuntu-2004: Resolving cookbook dependencies with Berkshelf 8.1.6...
+I, [2026-01-04T11:31:04.583125 #6996]  INFO -- default-ubuntu-2004: Removing non-cookbook files before transfer
+I, [2026-01-04T11:31:04.585938 #6996]  INFO -- default-ubuntu-2004: Preparing validation.pem
+I, [2026-01-04T11:31:04.586418 #6996]  INFO -- default-ubuntu-2004: Preparing client.rb
+I, [2026-01-04T11:31:04.661943 #6996]  INFO -- default-ubuntu-2004: ubuntu 20.04 aarch64
+I, [2026-01-04T11:31:04.662011 #6996]  INFO -- default-ubuntu-2004: Getting information for chef stable 18 for ubuntu...
+I, [2026-01-04T11:31:04.662021 #6996]  INFO -- default-ubuntu-2004: downloading https://omnitruck.chef.io/stable/chef/metadata?v=18&p=ubuntu&pv=20.04&m=aarch64
+I, [2026-01-04T11:31:04.662029 #6996]  INFO -- default-ubuntu-2004:   to file /tmp/kitchen/metadata.txt
+I, [2026-01-04T11:31:04.662087 #6996]  INFO -- default-ubuntu-2004: trying wget...
+I, [2026-01-04T11:31:05.447012 #6996]  INFO -- default-ubuntu-2004: sha1	16c83de33ec8636e45288ba545f8a9082879e553
+I, [2026-01-04T11:31:05.447127 #6996]  INFO -- default-ubuntu-2004: sha256	67fb75d67a400f0bfca6d1e29dbe7ed3097c00d0bc1606ab9d36d381a8ce1212
+I, [2026-01-04T11:31:05.447167 #6996]  INFO -- default-ubuntu-2004: url	https://packages.chef.io/files/stable/chef/18.8.54/ubuntu/20.04/chef_18.8.54-1_arm64.deb
+I, [2026-01-04T11:31:05.447295 #6996]  INFO -- default-ubuntu-2004: version	18.8.54
+I, [2026-01-04T11:31:05.449018 #6996]  INFO -- default-ubuntu-2004: downloaded metadata file looks valid...
+I, [2026-01-04T11:31:05.454865 #6996]  INFO -- default-ubuntu-2004: downloading https://packages.chef.io/files/stable/chef/18.8.54/ubuntu/20.04/chef_18.8.54-1_arm64.deb
+I, [2026-01-04T11:31:05.454966 #6996]  INFO -- default-ubuntu-2004:   to file /tmp/kitchen/chef_18.8.54-1_arm64.deb
+I, [2026-01-04T11:31:05.455082 #6996]  INFO -- default-ubuntu-2004: trying wget...
+I, [2026-01-04T11:31:07.391547 #6996]  INFO -- default-ubuntu-2004: Comparing checksum with sha256sum...
+I, [2026-01-04T11:31:07.489999 #6996]  INFO -- default-ubuntu-2004: Installing chef 18
+I, [2026-01-04T11:31:07.490063 #6996]  INFO -- default-ubuntu-2004: installing with dpkg...
+I, [2026-01-04T11:31:07.507344 #6996]  INFO -- default-ubuntu-2004: Selecting previously unselected package chef.
+I, [2026-01-04T11:31:07.509239 #6996]  INFO -- default-ubuntu-2004: (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 12315 files and directories currently installed.)
+I, [2026-01-04T11:31:07.509516 #6996]  INFO -- default-ubuntu-2004: Preparing to unpack .../chef_18.8.54-1_arm64.deb ...
+I, [2026-01-04T11:31:07.510361 #6996]  INFO -- default-ubuntu-2004: Unpacking chef (18.8.54-1) ...
+I, [2026-01-04T11:31:08.948334 #6996]  INFO -- default-ubuntu-2004: Setting up chef (18.8.54-1) ...
+I, [2026-01-04T11:31:08.955820 #6996]  INFO -- default-ubuntu-2004: Thank you for installing Chef Infra Client! For help getting started visit https://learn.chef.io
+I, [2026-01-04T11:31:08.967472 #6996]  INFO -- default-ubuntu-2004: Transferring files to <default-ubuntu-2004>
+I, [2026-01-04T11:31:09.421084 #6996]  INFO -- default-ubuntu-2004: Chef Infra Client, version 18.8.54
+I, [2026-01-04T11:31:09.421187 #6996]  INFO -- default-ubuntu-2004: Patents: https://www.chef.io/patents
+I, [2026-01-04T11:31:09.421386 #6996]  INFO -- default-ubuntu-2004: Infra Phase starting
+I, [2026-01-04T11:31:09.451055 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:09+00:00] WARN: Plugin Network: unable to detect ipaddress
+I, [2026-01-04T11:31:09.576964 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:09+00:00] ERROR: shard_seed: Failed to get dmi property serial_number: is dmidecode installed?
+I, [2026-01-04T11:31:09.581736 #6996]  INFO -- default-ubuntu-2004: Creating a new client identity for default-ubuntu-2004 using the validator key.
+I, [2026-01-04T11:31:09.619193 #6996]  INFO -- default-ubuntu-2004: Resolving cookbooks for run list: ["wordpress::default"]
+I, [2026-01-04T11:31:09.625310 #6996]  INFO -- default-ubuntu-2004: Synchronizing cookbooks:
+I, [2026-01-04T11:31:09.631568 #6996]  INFO -- default-ubuntu-2004:   - wordpress (1.0.0)
+I, [2026-01-04T11:31:09.631733 #6996]  INFO -- default-ubuntu-2004: Installing cookbook gem dependencies:
+I, [2026-01-04T11:31:09.632211 #6996]  INFO -- default-ubuntu-2004: Compiling cookbooks...
+I, [2026-01-04T11:31:09.788929 #6996]  INFO -- default-ubuntu-2004: Loading Chef InSpec profile files:
+I, [2026-01-04T11:31:09.789020 #6996]  INFO -- default-ubuntu-2004: Loading Chef InSpec input files:
+I, [2026-01-04T11:31:09.789062 #6996]  INFO -- default-ubuntu-2004: Loading Chef InSpec waiver files:
+I, [2026-01-04T11:31:09.794291 #6996]  INFO -- default-ubuntu-2004: Converging 45 resources
+I, [2026-01-04T11:31:09.794428 #6996]  INFO -- default-ubuntu-2004: Recipe: wordpress::apache
+I, [2026-01-04T11:31:15.293592 #6996]  INFO -- default-ubuntu-2004:   * apt_package[apache2] action install
+I, [2026-01-04T11:31:15.293685 #6996]  INFO -- default-ubuntu-2004:     - install version 2.4.41-4ubuntu3.23 of package apache2
+I, [2026-01-04T11:31:15.308445 #6996]  INFO -- default-ubuntu-2004:   * service[apache2] action enable (up to date)
+I, [2026-01-04T11:31:16.360416 #6996]  INFO -- default-ubuntu-2004:   * service[apache2] action start
+I, [2026-01-04T11:31:16.360753 #6996]  INFO -- default-ubuntu-2004:     - start service service[apache2]
+I, [2026-01-04T11:31:16.366258 #6996]  INFO -- default-ubuntu-2004:   * template[/etc/apache2/sites-available/wordpress.conf] action create
+I, [2026-01-04T11:31:16.377058 #6996]  INFO -- default-ubuntu-2004:     - create new file /etc/apache2/sites-available/wordpress.conf
+I, [2026-01-04T11:31:16.377144 #6996]  INFO -- default-ubuntu-2004:     - update content in file /etc/apache2/sites-available/wordpress.conf from none to 5a76ed
+I, [2026-01-04T11:31:16.377212 #6996]  INFO -- default-ubuntu-2004:     --- /etc/apache2/sites-available/wordpress.conf	2026-01-04 16:31:16.362692006 +0000
+I, [2026-01-04T11:31:16.377296 #6996]  INFO -- default-ubuntu-2004:     +++ /etc/apache2/sites-available/.chef-wordpress20260104-103-ikxemn.conf	2026-01-04 16:31:16.362692006 +0000
+I, [2026-01-04T11:31:16.377312 #6996]  INFO -- default-ubuntu-2004:     @@ -1,47 +1,94 @@
+I, [2026-01-04T11:31:16.377329 #6996]  INFO -- default-ubuntu-2004:     +<VirtualHost *:80>
+I, [2026-01-04T11:31:16.377391 #6996]  INFO -- default-ubuntu-2004:     +    ServerName localhost
+I, [2026-01-04T11:31:16.377405 #6996]  INFO -- default-ubuntu-2004:     +    DocumentRoot /var/www/html/wordpress
+I, [2026-01-04T11:31:16.377416 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.377430 #6996]  INFO -- default-ubuntu-2004:     +    <Directory /var/www/html/wordpress>
+I, [2026-01-04T11:31:16.377473 #6996]  INFO -- default-ubuntu-2004:     +        Options FollowSymLinks
+I, [2026-01-04T11:31:16.377485 #6996]  INFO -- default-ubuntu-2004:     +        AllowOverride All
+I, [2026-01-04T11:31:16.377496 #6996]  INFO -- default-ubuntu-2004:     +        Require all granted
+I, [2026-01-04T11:31:16.377506 #6996]  INFO -- default-ubuntu-2004:     +    </Directory>
+I, [2026-01-04T11:31:16.377516 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.377526 #6996]  INFO -- default-ubuntu-2004:     +    # Logging
+I, [2026-01-04T11:31:16.377536 #6996]  INFO -- default-ubuntu-2004:     +    ErrorLog ${APACHE_LOG_DIR}/wordpress_error.log
+I, [2026-01-04T11:31:16.377572 #6996]  INFO -- default-ubuntu-2004:     +    CustomLog ${APACHE_LOG_DIR}/wordpress_access.log combined
+I, [2026-01-04T11:31:16.377668 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.377710 #6996]  INFO -- default-ubuntu-2004:     +    # Security headers
+I, [2026-01-04T11:31:16.377722 #6996]  INFO -- default-ubuntu-2004:     +    Header always set X-Content-Type-Options nosniff
+I, [2026-01-04T11:31:16.377736 #6996]  INFO -- default-ubuntu-2004:     +    Header always set X-Frame-Options SAMEORIGIN
+I, [2026-01-04T11:31:16.377783 #6996]  INFO -- default-ubuntu-2004:     +    Header always set X-XSS-Protection "1; mode=block"
+I, [2026-01-04T11:31:16.377795 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.377806 #6996]  INFO -- default-ubuntu-2004:     +    # Enable rewrite rules for WordPress permalinks
+I, [2026-01-04T11:31:16.377849 #6996]  INFO -- default-ubuntu-2004:     +    <IfModule mod_rewrite.c>
+I, [2026-01-04T11:31:16.377862 #6996]  INFO -- default-ubuntu-2004:     +        RewriteEngine On
+I, [2026-01-04T11:31:16.377908 #6996]  INFO -- default-ubuntu-2004:     +        RewriteBase /
+I, [2026-01-04T11:31:16.377920 #6996]  INFO -- default-ubuntu-2004:     +        RewriteRule ^index\.php$ - [L]
+I, [2026-01-04T11:31:16.377930 #6996]  INFO -- default-ubuntu-2004:     +        RewriteCond %{REQUEST_FILENAME} !-f
+I, [2026-01-04T11:31:16.377941 #6996]  INFO -- default-ubuntu-2004:     +        RewriteCond %{REQUEST_FILENAME} !-d
+I, [2026-01-04T11:31:16.378039 #6996]  INFO -- default-ubuntu-2004:     +        RewriteRule . /index.php [L]
+I, [2026-01-04T11:31:16.378069 #6996]  INFO -- default-ubuntu-2004:     +    </IfModule>
+I, [2026-01-04T11:31:16.378096 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.378219 #6996]  INFO -- default-ubuntu-2004:     +    # PHP settings
+I, [2026-01-04T11:31:16.378322 #6996]  INFO -- default-ubuntu-2004:     +    <FilesMatch \.php$>
+I, [2026-01-04T11:31:16.378353 #6996]  INFO -- default-ubuntu-2004:     +        SetHandler application/x-httpd-php
+I, [2026-01-04T11:31:16.378381 #6996]  INFO -- default-ubuntu-2004:     +    </FilesMatch>
+I, [2026-01-04T11:31:16.378407 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.378436 #6996]  INFO -- default-ubuntu-2004:     +    # Deny access to sensitive files
+I, [2026-01-04T11:31:16.378466 #6996]  INFO -- default-ubuntu-2004:     +    <FilesMatch "^\.">
+I, [2026-01-04T11:31:16.378495 #6996]  INFO -- default-ubuntu-2004:     +        Require all denied
+I, [2026-01-04T11:31:16.378528 #6996]  INFO -- default-ubuntu-2004:     +    </FilesMatch>
+I, [2026-01-04T11:31:16.378556 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.378582 #6996]  INFO -- default-ubuntu-2004:     +    <Files wp-config.php>
+I, [2026-01-04T11:31:16.378610 #6996]  INFO -- default-ubuntu-2004:     +        Require all denied
+I, [2026-01-04T11:31:16.378637 #6996]  INFO -- default-ubuntu-2004:     +    </Files>
+I, [2026-01-04T11:31:16.378663 #6996]  INFO -- default-ubuntu-2004:     +
+I, [2026-01-04T11:31:16.378690 #6996]  INFO -- default-ubuntu-2004:     +    <Files xmlrpc.php>
+I, [2026-01-04T11:31:16.378963 #6996]  INFO -- default-ubuntu-2004:     +        Require all denied
+I, [2026-01-04T11:31:16.378999 #6996]  INFO -- default-ubuntu-2004:     +    </Files>
+I, [2026-01-04T11:31:16.379118 #6996]  INFO -- default-ubuntu-2004:     +</VirtualHost>
+I, [2026-01-04T11:31:16.379130 #6996]  INFO -- default-ubuntu-2004:     - change mode from '' to '0644'
+I, [2026-01-04T11:31:16.379141 #6996]  INFO -- default-ubuntu-2004:     - change owner from '' to 'root'
+I, [2026-01-04T11:31:16.379185 #6996]  INFO -- default-ubuntu-2004:     - change group from '' to 'root'
+I, [2026-01-04T11:31:16.379305 #6996]  INFO -- default-ubuntu-2004:   * template[/etc/httpd/conf.d/wordpress.conf] action create (skipped due to only_if)
+I, [2026-01-04T11:31:16.423772 #6996]  INFO -- default-ubuntu-2004:   * execute[enable_rewrite_module] action run
+I, [2026-01-04T11:31:16.423888 #6996]  INFO -- default-ubuntu-2004:     - execute a2enmod rewrite
+I, [2026-01-04T11:31:16.437454 #6996]  INFO -- default-ubuntu-2004:   * execute[enable_wordpress_site] action run
+I, [2026-01-04T11:31:16.437552 #6996]  INFO -- default-ubuntu-2004:     - execute a2ensite wordpress.conf
+I, [2026-01-04T11:31:16.449855 #6996]  INFO -- default-ubuntu-2004:   * execute[disable_default_site] action run
+I, [2026-01-04T11:31:16.449934 #6996]  INFO -- default-ubuntu-2004:     - execute a2dissite 000-default.conf
+I, [2026-01-04T11:31:16.450251 #6996]  INFO -- default-ubuntu-2004:   * log[apache_installation_complete] action write
+I, [2026-01-04T11:31:16.450274 #6996]  INFO -- default-ubuntu-2004: Recipe: wordpress::php
+I, [2026-01-04T11:31:22.380325 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php] action install
+I, [2026-01-04T11:31:22.380475 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php
+I, [2026-01-04T11:31:23.736110 #6996]  INFO -- default-ubuntu-2004:   * apt_package[libapache2-mod-php] action install
+I, [2026-01-04T11:31:23.736206 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package libapache2-mod-php
+I, [2026-01-04T11:31:26.195230 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-mysql] action install
+I, [2026-01-04T11:31:26.195335 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-mysql
+I, [2026-01-04T11:31:29.942227 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-gd] action install
+I, [2026-01-04T11:31:29.942331 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-gd
+I, [2026-01-04T11:31:32.866300 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-xml] action install
+I, [2026-01-04T11:31:32.866414 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-xml
+I, [2026-01-04T11:31:35.859805 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-mbstring] action install
+I, [2026-01-04T11:31:35.859909 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-mbstring
+I, [2026-01-04T11:31:37.286637 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-json] action install
+I, [2026-01-04T11:31:37.286819 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-json
+I, [2026-01-04T11:31:39.264254 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-curl] action install
+I, [2026-01-04T11:31:39.264403 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-curl
+I, [2026-01-04T11:31:41.323690 #6996]  INFO -- default-ubuntu-2004:   * apt_package[php-zip] action install
+I, [2026-01-04T11:31:41.323970 #6996]  INFO -- default-ubuntu-2004:     - install version 2:7.4+75 of package php-zip
+I, [2026-01-04T11:31:41.324074 #6996]  INFO -- default-ubuntu-2004:   * directory[/etc/php.d] action create (skipped due to only_if)
+I, [2026-01-04T11:31:41.324186 #6996]  INFO -- default-ubuntu-2004:   * service[apache2] action nothing (skipped due to action :nothing)
+I, [2026-01-04T11:31:41.324522 #6996]  INFO -- default-ubuntu-2004:   * log[php_installation_complete] action write
+I, [2026-01-04T11:31:41.324537 #6996]  INFO -- default-ubuntu-2004: Recipe: wordpress::mysql
+I, [2026-01-04T11:31:50.757739 #6996]  INFO -- default-ubuntu-2004:   * apt_package[mariadb-server] action install
+I, [2026-01-04T11:31:50.757870 #6996]  INFO -- default-ubuntu-2004:     - install version 1:10.3.39-0ubuntu0.20.04.2 of package mariadb-server
+I, [2026-01-04T11:31:52.149004 #6996]  INFO -- default-ubuntu-2004:   * apt_package[mariadb-client] action install
+I, [2026-01-04T11:31:52.149139 #6996]  INFO -- default-ubuntu-2004:     - install version 1:10.3.39-0ubuntu0.20.04.2 of package mariadb-client
+I, [2026-01-04T11:31:52.168744 #6996]  INFO -- default-ubuntu-2004:   * service[mariadb] action enable
+I, [2026-01-04T11:31:52.168804 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.168827 #6996]  INFO -- default-ubuntu-2004:     ================================================================================
+I, [2026-01-04T11:31:52.168855 #6996]  INFO -- default-ubuntu-2004:     Error executing action `enable` on resource 'service[mariadb]'
+I, [2026-01-04T11:31:52.168994 #6996]  INFO -- default-ubuntu-2004:     ================================================================================
+I, [2026-01-04T11:31:52.169037 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.169069 #6996]  INFO -- default-ubuntu-2004:     Mixlib::ShellOut::ShellCommandFailed
+I, [2026-01-04T11:31:52.169086 #6996]  INFO -- default-ubuntu-2004:     ------------------------------------
+I, [2026-01-04T11:31:52.169100 #6996]  INFO -- default-ubuntu-2004:     Expected process to exit with [0], but received '1'
+I, [2026-01-04T11:31:52.169113 #6996]  INFO -- default-ubuntu-2004:     ---- Begin output of /usr/sbin/update-rc.d mariadb defaults 20 80 ----
+I, [2026-01-04T11:31:52.169258 #6996]  INFO -- default-ubuntu-2004:     STDOUT: 
+I, [2026-01-04T11:31:52.169271 #6996]  INFO -- default-ubuntu-2004:     STDERR: perl: warning: Setting locale failed.
+I, [2026-01-04T11:31:52.169281 #6996]  INFO -- default-ubuntu-2004:     perl: warning: Please check that your locale settings:
+I, [2026-01-04T11:31:52.169386 #6996]  INFO -- default-ubuntu-2004:     	LANGUAGE = "en_US.UTF-8",
+I, [2026-01-04T11:31:52.169398 #6996]  INFO -- default-ubuntu-2004:     	LC_ALL = "en_US.UTF-8",
+I, [2026-01-04T11:31:52.169408 #6996]  INFO -- default-ubuntu-2004:     	LANG = "en_US.UTF-8"
+I, [2026-01-04T11:31:52.169493 #6996]  INFO -- default-ubuntu-2004:  are supported and installed on your system.
+I, [2026-01-04T11:31:52.169515 #6996]  INFO -- default-ubuntu-2004:     perl: warning: Falling back to the standard locale ("C").
+I, [2026-01-04T11:31:52.169529 #6996]  INFO -- default-ubuntu-2004:     update-rc.d: error: unable to read /etc/init.d/mariadb
+I, [2026-01-04T11:31:52.169543 #6996]  INFO -- default-ubuntu-2004:     ---- End output of /usr/sbin/update-rc.d mariadb defaults 20 80 ----
+I, [2026-01-04T11:31:52.169554 #6996]  INFO -- default-ubuntu-2004:     Ran /usr/sbin/update-rc.d mariadb defaults 20 80 returned 1
+I, [2026-01-04T11:31:52.169564 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.169574 #6996]  INFO -- default-ubuntu-2004:     Resource Declaration:
+I, [2026-01-04T11:31:52.169584 #6996]  INFO -- default-ubuntu-2004:     ---------------------
+I, [2026-01-04T11:31:52.169594 #6996]  INFO -- default-ubuntu-2004:     # In /tmp/kitchen/cache/cookbooks/wordpress/recipes/mysql.rb
+I, [2026-01-04T11:31:52.169604 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.169614 #6996]  INFO -- default-ubuntu-2004:      33: service mysql_service do
+I, [2026-01-04T11:31:52.169623 #6996]  INFO -- default-ubuntu-2004:      34:   action [:enable, :start]
+I, [2026-01-04T11:31:52.169633 #6996]  INFO -- default-ubuntu-2004:      35: end
+I, [2026-01-04T11:31:52.169643 #6996]  INFO -- default-ubuntu-2004:      36: 
+I, [2026-01-04T11:31:52.169653 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.169662 #6996]  INFO -- default-ubuntu-2004:     Compiled Resource:
+I, [2026-01-04T11:31:52.169672 #6996]  INFO -- default-ubuntu-2004:     ------------------
+I, [2026-01-04T11:31:52.169682 #6996]  INFO -- default-ubuntu-2004:     # Declared in /tmp/kitchen/cache/cookbooks/wordpress/recipes/mysql.rb:33:in `from_file'
+I, [2026-01-04T11:31:52.169692 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.169702 #6996]  INFO -- default-ubuntu-2004:     service("mariadb") do
+I, [2026-01-04T11:31:52.169711 #6996]  INFO -- default-ubuntu-2004:       action [:enable, :start]
+I, [2026-01-04T11:31:52.169721 #6996]  INFO -- default-ubuntu-2004:       default_guard_interpreter :default
+I, [2026-01-04T11:31:52.169734 #6996]  INFO -- default-ubuntu-2004:       declared_type :service
+I, [2026-01-04T11:31:52.169744 #6996]  INFO -- default-ubuntu-2004:       cookbook_name "wordpress"
+I, [2026-01-04T11:31:52.171024 #6996]  INFO -- default-ubuntu-2004:       recipe_name "mysql"
+I, [2026-01-04T11:31:52.171153 #6996]  INFO -- default-ubuntu-2004:       service_name "mariadb"
+I, [2026-01-04T11:31:52.171187 #6996]  INFO -- default-ubuntu-2004:       supports {:restart=>nil, :reload=>nil, :status=>nil}
+I, [2026-01-04T11:31:52.171226 #6996]  INFO -- default-ubuntu-2004:       pattern "mariadb"
+I, [2026-01-04T11:31:52.171256 #6996]  INFO -- default-ubuntu-2004:     end
+I, [2026-01-04T11:31:52.171656 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.171803 #6996]  INFO -- default-ubuntu-2004:     System Info:
+I, [2026-01-04T11:31:52.171822 #6996]  INFO -- default-ubuntu-2004:     ------------
+I, [2026-01-04T11:31:52.171838 #6996]  INFO -- default-ubuntu-2004:     chef_version=18.8.54
+I, [2026-01-04T11:31:52.171853 #6996]  INFO -- default-ubuntu-2004:     platform=ubuntu
+I, [2026-01-04T11:31:52.171869 #6996]  INFO -- default-ubuntu-2004:     platform_version=20.04
+I, [2026-01-04T11:31:52.171884 #6996]  INFO -- default-ubuntu-2004:     ruby=ruby 3.1.7p261 (2025-03-26 revision 0a3704f218) [aarch64-linux]
+I, [2026-01-04T11:31:52.171903 #6996]  INFO -- default-ubuntu-2004:     program_name=/opt/chef/bin/chef-client
+I, [2026-01-04T11:31:52.171919 #6996]  INFO -- default-ubuntu-2004:     executable=/opt/chef/bin/chef-client
+I, [2026-01-04T11:31:52.171934 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:52.172254 #6996]  INFO -- default-ubuntu-2004: Recipe: wordpress::php
+I, [2026-01-04T11:31:53.298960 #6996]  INFO -- default-ubuntu-2004:   * service[apache2] action restart
+I, [2026-01-04T11:31:53.299084 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.299116 #6996]  INFO -- default-ubuntu-2004:     ================================================================================
+I, [2026-01-04T11:31:53.299314 #6996]  INFO -- default-ubuntu-2004:     Error executing action `restart` on resource 'service[apache2]'
+I, [2026-01-04T11:31:53.299345 #6996]  INFO -- default-ubuntu-2004:     ================================================================================
+I, [2026-01-04T11:31:53.299431 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.299451 #6996]  INFO -- default-ubuntu-2004:     Mixlib::ShellOut::ShellCommandFailed
+I, [2026-01-04T11:31:53.299466 #6996]  INFO -- default-ubuntu-2004:     ------------------------------------
+I, [2026-01-04T11:31:53.299482 #6996]  INFO -- default-ubuntu-2004:     Expected process to exit with [0], but received '1'
+I, [2026-01-04T11:31:53.299498 #6996]  INFO -- default-ubuntu-2004:     ---- Begin output of /etc/init.d/apache2 start ----
+I, [2026-01-04T11:31:53.299514 #6996]  INFO -- default-ubuntu-2004:     STDOUT: * Starting Apache httpd web server apache2
+I, [2026-01-04T11:31:53.299542 #6996]  INFO -- default-ubuntu-2004:      * 
+I, [2026-01-04T11:31:53.299571 #6996]  INFO -- default-ubuntu-2004:      * The apache2 configtest failed.
+I, [2026-01-04T11:31:53.299602 #6996]  INFO -- default-ubuntu-2004:     STDERR: Output of config test was:
+I, [2026-01-04T11:31:53.299632 #6996]  INFO -- default-ubuntu-2004:     AH00112: Warning: DocumentRoot [/var/www/html/wordpress] does not exist
+I, [2026-01-04T11:31:53.299664 #6996]  INFO -- default-ubuntu-2004:     AH00526: Syntax error on line 16 of /etc/apache2/sites-enabled/wordpress.conf:
+I, [2026-01-04T11:31:53.299703 #6996]  INFO -- default-ubuntu-2004:     Invalid command 'Header', perhaps misspelled or defined by a module not included in the server configuration
+I, [2026-01-04T11:31:53.299739 #6996]  INFO -- default-ubuntu-2004:     Action 'configtest' failed.
+I, [2026-01-04T11:31:53.299770 #6996]  INFO -- default-ubuntu-2004:     The Apache error log may have more information.
+I, [2026-01-04T11:31:53.300354 #6996]  INFO -- default-ubuntu-2004:     ---- End output of /etc/init.d/apache2 start ----
+I, [2026-01-04T11:31:53.300405 #6996]  INFO -- default-ubuntu-2004:     Ran /etc/init.d/apache2 start returned 1
+I, [2026-01-04T11:31:53.300437 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.300531 #6996]  INFO -- default-ubuntu-2004:     Resource Declaration:
+I, [2026-01-04T11:31:53.300610 #6996]  INFO -- default-ubuntu-2004:     ---------------------
+I, [2026-01-04T11:31:53.300642 #6996]  INFO -- default-ubuntu-2004:     # In /tmp/kitchen/cache/cookbooks/wordpress/recipes/php.rb
+I, [2026-01-04T11:31:53.300754 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.300768 #6996]  INFO -- default-ubuntu-2004:      47: service apache_service do
+I, [2026-01-04T11:31:53.300780 #6996]  INFO -- default-ubuntu-2004:      48:   action :nothing
+I, [2026-01-04T11:31:53.300854 #6996]  INFO -- default-ubuntu-2004:      49: end
+I, [2026-01-04T11:31:53.301059 #6996]  INFO -- default-ubuntu-2004:      50: 
+I, [2026-01-04T11:31:53.301176 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.301230 #6996]  INFO -- default-ubuntu-2004:     Compiled Resource:
+I, [2026-01-04T11:31:53.301260 #6996]  INFO -- default-ubuntu-2004:     ------------------
+I, [2026-01-04T11:31:53.301289 #6996]  INFO -- default-ubuntu-2004:     # Declared in /tmp/kitchen/cache/cookbooks/wordpress/recipes/php.rb:47:in `from_file'
+I, [2026-01-04T11:31:53.301317 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.301802 #6996]  INFO -- default-ubuntu-2004:     service("apache2") do
+I, [2026-01-04T11:31:53.301838 #6996]  INFO -- default-ubuntu-2004:       action [:nothing]
+I, [2026-01-04T11:31:53.301868 #6996]  INFO -- default-ubuntu-2004:       default_guard_interpreter :default
+I, [2026-01-04T11:31:53.301899 #6996]  INFO -- default-ubuntu-2004:       declared_type :service
+I, [2026-01-04T11:31:53.301935 #6996]  INFO -- default-ubuntu-2004:       cookbook_name "wordpress"
+I, [2026-01-04T11:31:53.301963 #6996]  INFO -- default-ubuntu-2004:       recipe_name "php"
+I, [2026-01-04T11:31:53.301990 #6996]  INFO -- default-ubuntu-2004:       service_name "apache2"
+I, [2026-01-04T11:31:53.302028 #6996]  INFO -- default-ubuntu-2004:       supports {:restart=>nil, :reload=>nil, :status=>nil}
+I, [2026-01-04T11:31:53.302056 #6996]  INFO -- default-ubuntu-2004:       pattern "apache2"
+I, [2026-01-04T11:31:53.302083 #6996]  INFO -- default-ubuntu-2004:     end
+I, [2026-01-04T11:31:53.302109 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.302514 #6996]  INFO -- default-ubuntu-2004:     System Info:
+I, [2026-01-04T11:31:53.302550 #6996]  INFO -- default-ubuntu-2004:     ------------
+I, [2026-01-04T11:31:53.302657 #6996]  INFO -- default-ubuntu-2004:     chef_version=18.8.54
+I, [2026-01-04T11:31:53.302720 #6996]  INFO -- default-ubuntu-2004:     platform=ubuntu
+I, [2026-01-04T11:31:53.302752 #6996]  INFO -- default-ubuntu-2004:     platform_version=20.04
+I, [2026-01-04T11:31:53.302852 #6996]  INFO -- default-ubuntu-2004:     ruby=ruby 3.1.7p261 (2025-03-26 revision 0a3704f218) [aarch64-linux]
+I, [2026-01-04T11:31:53.302872 #6996]  INFO -- default-ubuntu-2004:     program_name=/opt/chef/bin/chef-client
+I, [2026-01-04T11:31:53.302977 #6996]  INFO -- default-ubuntu-2004:     executable=/opt/chef/bin/chef-client
+I, [2026-01-04T11:31:53.302995 #6996]  INFO -- default-ubuntu-2004:     
+I, [2026-01-04T11:31:53.303076 #6996]  INFO -- default-ubuntu-2004: 
+I, [2026-01-04T11:31:53.303116 #6996]  INFO -- default-ubuntu-2004: Running handlers:
+I, [2026-01-04T11:31:53.303197 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] ERROR: Running exception handlers
+I, [2026-01-04T11:31:53.303274 #6996]  INFO -- default-ubuntu-2004: Running handlers complete
+I, [2026-01-04T11:31:53.303348 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] ERROR: Exception handlers complete
+I, [2026-01-04T11:31:53.303427 #6996]  INFO -- default-ubuntu-2004: Infra Phase failed. 17 resources updated in 43 seconds
+I, [2026-01-04T11:31:53.303577 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] FATAL: Stacktrace dumped to /tmp/kitchen/cache/chef-stacktrace.out
+I, [2026-01-04T11:31:53.303596 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] FATAL: ---------------------------------------------------------------------------------------
+I, [2026-01-04T11:31:53.303614 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] FATAL: PLEASE PROVIDE THE CONTENTS OF THE stacktrace.out FILE (above) IF YOU FILE A BUG REPORT
+I, [2026-01-04T11:31:53.303752 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] FATAL: ---------------------------------------------------------------------------------------
+I, [2026-01-04T11:31:53.303874 #6996]  INFO -- default-ubuntu-2004: [2026-01-04T16:31:53+00:00] FATAL: Chef::Exceptions::MultipleFailures: Multiple failures occurred:
+I, [2026-01-04T11:31:53.303908 #6996]  INFO -- default-ubuntu-2004: * Mixlib::ShellOut::ShellCommandFailed occurred in Chef Infra Client run: service[mariadb] (wordpress::mysql line 33) had an error: Mixlib::ShellOut::ShellCommandFailed: Expected process to exit with [0], but received '1'
+I, [2026-01-04T11:31:53.303928 #6996]  INFO -- default-ubuntu-2004: ---- Begin output of /usr/sbin/update-rc.d mariadb defaults 20 80 ----
+I, [2026-01-04T11:31:53.303946 #6996]  INFO -- default-ubuntu-2004: STDOUT: 
+I, [2026-01-04T11:31:53.303962 #6996]  INFO -- default-ubuntu-2004: STDERR: perl: warning: Setting locale failed.
+I, [2026-01-04T11:31:53.303978 #6996]  INFO -- default-ubuntu-2004: perl: warning: Please check that your locale settings:
+I, [2026-01-04T11:31:53.303997 #6996]  INFO -- default-ubuntu-2004: 	LANGUAGE = "en_US.UTF-8",
+I, [2026-01-04T11:31:53.304012 #6996]  INFO -- default-ubuntu-2004: 	LC_ALL = "en_US.UTF-8",
+I, [2026-01-04T11:31:53.304034 #6996]  INFO -- default-ubuntu-2004: 	LANG = "en_US.UTF-8"
+I, [2026-01-04T11:31:53.304051 #6996]  INFO -- default-ubuntu-2004:     are supported and installed on your system.
+I, [2026-01-04T11:31:53.304070 #6996]  INFO -- default-ubuntu-2004: perl: warning: Falling back to the standard locale ("C").
+I, [2026-01-04T11:31:53.304087 #6996]  INFO -- default-ubuntu-2004: update-rc.d: error: unable to read /etc/init.d/mariadb
+I, [2026-01-04T11:31:53.304103 #6996]  INFO -- default-ubuntu-2004: ---- End output of /usr/sbin/update-rc.d mariadb defaults 20 80 ----
+I, [2026-01-04T11:31:53.304119 #6996]  INFO -- default-ubuntu-2004: Ran /usr/sbin/update-rc.d mariadb defaults 20 80 returned 1
+I, [2026-01-04T11:31:53.304137 #6996]  INFO -- default-ubuntu-2004: * Mixlib::ShellOut::ShellCommandFailed occurred in delayed notification: service[apache2] (wordpress::php line 47) had an error: Mixlib::ShellOut::ShellCommandFailed: Expected process to exit with [0], but received '1'
+I, [2026-01-04T11:31:53.304152 #6996]  INFO -- default-ubuntu-2004: ---- Begin output of /etc/init.d/apache2 start ----
+I, [2026-01-04T11:31:53.304168 #6996]  INFO -- default-ubuntu-2004: STDOUT: * Starting Apache httpd web server apache2
+I, [2026-01-04T11:31:53.304181 #6996]  INFO -- default-ubuntu-2004:  * 
+I, [2026-01-04T11:31:53.304196 #6996]  INFO -- default-ubuntu-2004:  * The apache2 configtest failed.
+I, [2026-01-04T11:31:53.304210 #6996]  INFO -- default-ubuntu-2004: STDERR: Output of config test was:
+I, [2026-01-04T11:31:53.304228 #6996]  INFO -- default-ubuntu-2004: AH00112: Warning: DocumentRoot [/var/www/html/wordpress] does not exist
+I, [2026-01-04T11:31:53.304245 #6996]  INFO -- default-ubuntu-2004: AH00526: Syntax error on line 16 of /etc/apache2/sites-enabled/wordpress.conf:
+I, [2026-01-04T11:31:53.304260 #6996]  INFO -- default-ubuntu-2004: Invalid command 'Header', perhaps misspelled or defined by a module not included in the server configuration
+I, [2026-01-04T11:31:53.304274 #6996]  INFO -- default-ubuntu-2004: Action 'configtest' failed.
+I, [2026-01-04T11:31:53.304288 #6996]  INFO -- default-ubuntu-2004: The Apache error log may have more information.
+I, [2026-01-04T11:31:53.304301 #6996]  INFO -- default-ubuntu-2004: ---- End output of /etc/init.d/apache2 start ----
+I, [2026-01-04T11:31:53.304315 #6996]  INFO -- default-ubuntu-2004: Ran /etc/init.d/apache2 start returned 1
+I, [2026-01-04T11:31:53.304328 #6996]  INFO -- default-ubuntu-2004: 
+E, [2026-01-04T11:31:53.330818 #6996] ERROR -- default-ubuntu-2004: Converge failed on instance <default-ubuntu-2004>.
+E, [2026-01-04T11:31:53.330970 #6996] ERROR -- default-ubuntu-2004: ------Exception-------
+E, [2026-01-04T11:31:53.331008 #6996] ERROR -- default-ubuntu-2004: Class: Kitchen::ActionFailed
+E, [2026-01-04T11:31:53.331023 #6996] ERROR -- default-ubuntu-2004: Message: SSH exited (1) for command: [sh -c '
+no_proxy="*.azureedge.net"; export no_proxy
+NO_PROXY="*.azureedge.net"; export NO_PROXY
+TEST_KITCHEN="1"; export TEST_KITCHEN
+CHEF_LICENSE="accept-silent"; export CHEF_LICENSE
+sudo -E /opt/chef/bin/chef-client --local-mode --config /tmp/kitchen/client.rb --log_level auto --force-formatter --no-color --json-attributes /tmp/kitchen/dna.json --chef-zero-port 8889 
+']
+E, [2026-01-04T11:31:53.331039 #6996] ERROR -- default-ubuntu-2004: ----------------------
+E, [2026-01-04T11:31:53.331051 #6996] ERROR -- default-ubuntu-2004: ------Backtrace-------
+E, [2026-01-04T11:31:53.331063 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/provisioner/base.rb:122:in `rescue in call'
+E, [2026-01-04T11:31:53.331078 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/provisioner/base.rb:121:in `call'
+E, [2026-01-04T11:31:53.331090 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:420:in `block in converge_action'
+E, [2026-01-04T11:31:53.331103 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:564:in `synchronize_or_call'
+E, [2026-01-04T11:31:53.331115 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:525:in `block in action'
+E, [2026-01-04T11:31:53.331127 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/benchmark-0.5.0/lib/benchmark.rb:305:in `measure'
+E, [2026-01-04T11:31:53.331138 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:524:in `action'
+E, [2026-01-04T11:31:53.331149 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:414:in `converge_action'
+E, [2026-01-04T11:31:53.331160 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:392:in `block (2 levels) in transition_to'
+E, [2026-01-04T11:31:53.331172 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/lifecycle_hooks.rb:47:in `run_with_hooks'
+E, [2026-01-04T11:31:53.331184 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:391:in `block in transition_to'
+E, [2026-01-04T11:31:53.331206 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:390:in `each'
+E, [2026-01-04T11:31:53.331218 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:390:in `transition_to'
+E, [2026-01-04T11:31:53.331229 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:139:in `converge'
+E, [2026-01-04T11:31:53.331240 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/command.rb:195:in `public_send'
+E, [2026-01-04T11:31:53.331252 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/command.rb:195:in `run_action_in_thread'
+E, [2026-01-04T11:31:53.331263 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/command.rb:166:in `block (2 levels) in run_action'
+E, [2026-01-04T11:31:53.331282 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/logging-2.4.0/lib/logging/diagnostic_context.rb:474:in `block in create_with_logging_context'
+E, [2026-01-04T11:31:53.331293 #6996] ERROR -- default-ubuntu-2004: ----End Backtrace-----
+E, [2026-01-04T11:31:53.331305 #6996] ERROR -- default-ubuntu-2004: ---Nested Exception---
+E, [2026-01-04T11:31:53.331317 #6996] ERROR -- default-ubuntu-2004: Class: Kitchen::Transport::SshFailed
+E, [2026-01-04T11:31:53.331329 #6996] ERROR -- default-ubuntu-2004: Message: SSH exited (1) for command: [sh -c '
+no_proxy="*.azureedge.net"; export no_proxy
+NO_PROXY="*.azureedge.net"; export NO_PROXY
+TEST_KITCHEN="1"; export TEST_KITCHEN
+CHEF_LICENSE="accept-silent"; export CHEF_LICENSE
+sudo -E /opt/chef/bin/chef-client --local-mode --config /tmp/kitchen/client.rb --log_level auto --force-formatter --no-color --json-attributes /tmp/kitchen/dna.json --chef-zero-port 8889 
+']
+E, [2026-01-04T11:31:53.331342 #6996] ERROR -- default-ubuntu-2004: ----------------------
+E, [2026-01-04T11:31:53.331353 #6996] ERROR -- default-ubuntu-2004: ------Backtrace-------
+E, [2026-01-04T11:31:53.331365 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/provisioner/base.rb:122:in `rescue in call'
+E, [2026-01-04T11:31:53.331376 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/provisioner/base.rb:121:in `call'
+E, [2026-01-04T11:31:53.331388 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:420:in `block in converge_action'
+E, [2026-01-04T11:31:53.331399 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:564:in `synchronize_or_call'
+E, [2026-01-04T11:31:53.331411 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:525:in `block in action'
+E, [2026-01-04T11:31:53.331423 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/benchmark-0.5.0/lib/benchmark.rb:305:in `measure'
+E, [2026-01-04T11:31:53.331436 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:524:in `action'
+E, [2026-01-04T11:31:53.331447 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:414:in `converge_action'
+E, [2026-01-04T11:31:53.331460 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:392:in `block (2 levels) in transition_to'
+E, [2026-01-04T11:31:53.331472 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/lifecycle_hooks.rb:47:in `run_with_hooks'
+E, [2026-01-04T11:31:53.331486 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:391:in `block in transition_to'
+E, [2026-01-04T11:31:53.331496 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:390:in `each'
+E, [2026-01-04T11:31:53.331508 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:390:in `transition_to'
+E, [2026-01-04T11:31:53.331520 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/instance.rb:139:in `converge'
+E, [2026-01-04T11:31:53.331532 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/command.rb:195:in `public_send'
+E, [2026-01-04T11:31:53.331543 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/command.rb:195:in `run_action_in_thread'
+E, [2026-01-04T11:31:53.331560 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/test-kitchen-3.9.1/lib/kitchen/command.rb:166:in `block (2 levels) in run_action'
+E, [2026-01-04T11:31:53.331572 #6996] ERROR -- default-ubuntu-2004: /opt/chef-workstation/embedded/lib/ruby/gems/3.1.0/gems/logging-2.4.0/lib/logging/diagnostic_context.rb:474:in `block in create_with_logging_context'
+E, [2026-01-04T11:31:53.331583 #6996] ERROR -- default-ubuntu-2004: ----End Backtrace-----

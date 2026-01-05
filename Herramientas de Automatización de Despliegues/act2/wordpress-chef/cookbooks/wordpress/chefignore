@@ -1,0 +1,43 @@
+# OS generated files
+.DS_Store
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor and IDE files
+*~
+*.swp
+*.swo
+.idea
+*.sublime-project
+*.sublime-workspace
+.vscode
+
+# Test related
+.kitchen/
+.kitchen.local.yml
+kitchen.local.yml
+spec/
+test/
+features/
+
+# Berkshelf and bundler
+Berksfile.lock
+Gemfile.lock
+vendor/
+.bundle/
+
+# Documentation
+README.md
+CHANGELOG.md
+CONTRIBUTING.md
+LICENSE
+
+# Git
+.git/
+.gitignore
+
+# Vagrant
+.vagrant/
+Vagrantfile

@@ -1,0 +1,35 @@
+---
+# Test Kitchen configuration for WordPress Cookbook
+# Configuración según documentación del curso
+
+driver:
+  name: vagrant
+
+provisioner:
+  name: chef_infra
+
+verifier:
+  name: inspec
+
+platforms:
+  - name: ubuntu-20.04
+  - name: centos-7
+
+suites:
+  - name: default
+    run_list:
+      - recipe[wordpress::default]
+    verifier:
+      inspec_tests:
+        - test/integration/default
+    attributes:
+      wordpress:
+        db:
+          name: wordpress
+          user: wp_user
+          password: wp_secure_password_2024
+          host: localhost
+        site_title: Mi Blog WordPress
+        admin_user: admin
+        admin_password: admin_password_2024
+        admin_email: admin@example.com

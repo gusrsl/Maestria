@@ -1,0 +1,1 @@
+thisnode ansible_connection=local

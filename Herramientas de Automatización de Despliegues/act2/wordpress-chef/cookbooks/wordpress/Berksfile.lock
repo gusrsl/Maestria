@@ -1,0 +1,7 @@
+DEPENDENCIES
+  wordpress
+    path: .
+    metadata: true
+
+GRAPH
+  wordpress (1.0.0)

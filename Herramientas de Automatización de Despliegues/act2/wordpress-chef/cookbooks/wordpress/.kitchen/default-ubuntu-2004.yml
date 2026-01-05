@@ -1,0 +1,10 @@
+---
+last_error: Kitchen::ActionFailed
+username: kitchen
+ssh_key: "/Users/gustavorodriguez/Documents/Maestria/Herramientas de Automatización
+  de Despliegues/act2/wordpress-chef/cookbooks/wordpress/.kitchen/docker_id_rsa"
+image_id: c80df3e656fe
+container_id: fdb3c0d8a06f4184539ba3a1c617176cb6493584d46552461f81bf3e9662265c
+hostname: localhost
+port: 50030
+last_action: create

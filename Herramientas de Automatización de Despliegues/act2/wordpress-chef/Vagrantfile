@@ -1,0 +1,80 @@
+# -*- mode: ruby -*-
+# vi: set ft=ruby :
+
+# Vagrantfile for WordPress Chef Cookbook
+# Configuración según documentación del curso MUDEVOPS04
+
+Vagrant.configure("2") do |config|
+  # Ubuntu 22.04 box
+  config.vm.box = "bento/ubuntu-22.04"
+  
+  # VM hostname
+  config.vm.hostname = "wordpress-server"
+  
+  # Network configuration
+  config.vm.network "forwarded_port", guest: 80, host: 8080
+  config.vm.network "private_network", ip: "192.168.33.10"
+
+  # VirtualBox provider configuration
+  config.vm.provider "virtualbox" do |vb|
+    vb.memory = "1024"
+  end
+
+  # Install Chef
+  config.vm.provision "shell", inline: <<-SHELL
+    apt-get update
+    curl -L https://chef.io/chef/install.sh | sudo bash
+  SHELL
+
+  # Chef Solo provisioner
+  config.vm.provision :chef_solo do |chef|
+    chef.cookbooks_path = "cookbooks"
+    chef.add_recipe "wordpress"
+    chef.arguments = "--chef-license accept -l info"
+    chef.install = false
+    
+    # Custom attributes
+    chef.json = {
+      "wordpress" => {
+        "db" => {
+          "name" => "wordpress",
+          "user" => "wp_user",
+          "password" => "wp_secure_password_2024",
+          "host" => "localhost"
+        },
+        "site_title" => "Mi Blog WordPress con Chef",
+        "admin_user" => "admin",
+        "admin_password" => "admin_password_2024",
+        "admin_email" => "admin@example.com",
+        "server_name" => "192.168.33.10"
+      }
+    }
+  end
+
+  # Post-provision message
+  config.vm.post_up_message = <<-MESSAGE
+  ============================================
+  WordPress has been successfully provisioned!
+  ============================================
+  
+  Access your WordPress site at:
+    - http://192.168.33.10
+    - http://localhost:8080
+  
+  WordPress Admin:
+    - URL: http://192.168.33.10/wp-admin
+    - User: admin
+    - Password: admin_password_2024
+  
+  To SSH into the VM:
+    vagrant ssh
+  
+  To reprovision:
+    vagrant provision
+  
+  To destroy:
+    vagrant destroy
+  ============================================
+  MESSAGE
+
+end

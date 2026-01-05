@@ -1,0 +1,7 @@
+Here some commands from en /vagrant:
+ansible localhost -m ping
+ansible-playbook  -v ./provisioning/playbook.yml
+
+ansible-inventory -i inventory --list
+
+ 
